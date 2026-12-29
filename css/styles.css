@@ -820,3 +820,13 @@ a, .accent, .hero h1 .accent, .steps3 span, .direct a:hover, .nav a.is-active { 
 @media (prefers-reduced-motion: reduce) {
   .rows li, .steps3 li, #story .narrow, .form { transition: none; }
 }
+
+/* Client login: a quiet text link, not a button. Section links stay hidden on
+   small screens; this link stays visible before Book a call. */
+.nav a.client-login { color: #a1a1a6; }
+.nav a.client-login:hover { color: var(--text); }
+@media (max-width: 899px) {
+  .nav { display: flex; }
+  .nav a:not(.client-login),
+  .nav-ink { display: none; }
+}
